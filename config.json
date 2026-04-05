@@ -1,0 +1,29 @@
+{
+  "watch_folders": [],
+  "extensions": [
+    ".ppt",
+    ".pptx",
+    ".docx",
+    ".txt",
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".pdf",
+    ".xlsx",
+    ".mp4"
+  ],
+  "api": {
+    "base_url": "https://api.siliconflow.cn/v1",
+    "api_key": "",
+    "model": "Qwen/Qwen2-7B-Instruct"
+  },
+  "subject_folders": {},
+  "cses_path": "",
+  "organize_schedule": {
+    "enabled": true,
+    "custom_windows": []
+  },
+  "auto_startup": false,
+  "log_level": "INFO",
+  "cache_dir": "cache"
+}
